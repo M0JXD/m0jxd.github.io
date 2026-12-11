@@ -1,7 +1,7 @@
 ---
 title: About M0JXD's Website
 description: How I created this site, and why it is the way it is.
-created: "Friday, 06 November 2026"
+created: "Friday, 6 November 2026"
 ---
 
 # {{ title }}
@@ -12,7 +12,7 @@ Still, I want it to be detailed somewhere, after all I'm a person interested in 
 
 Primarily, this is SSG site made with Build Awesome (formerly known as Eleventy).
 Nearly every page is wrote in Markdown and as you can likely tell it's being hosted with GitHub pages (well, except for the time I ran it over [packet radio](/packet-radio)).
-So... nothing radically interesting or different behind it's tech stack.
+So... nothing radically interesting or different behind its tech stack.
 
 I'd wanted to make a website for quite some time before starting this one back around Christmas 2025, but I'm not a web developer.
 I ended up learning enough to hack it together thanks to the Odin project and watching tutorials for Jekyll's site generator, which I intended to use before I arrived on Eleventy.
